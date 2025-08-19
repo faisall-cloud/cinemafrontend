@@ -1,0 +1,53 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.navbar {
+  background-color: rgba(0, 0, 0, 0.434);
+  position: fixed;
+  z-index: 9999;
+  top: 0;
+  padding: 26px;
+  width: 100%;
+  /* box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2); */
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin: auto;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.navbar-logo img {
+  width: 60px;
+  height: 40px;
+  /* object-fit: contain; */
+}
+
+.navbar-links {
+  display: flex;
+  gap: 54px;
+}
+
+.nav-link {
+  color: #fff;
+  text-decoration: none;
+  font-family: "Plus Jakarta Sans", sans-serif ;
+  font-size: 14px;
+  font-weight: 200;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #facc15; /* Tailwind's yellow-400 */
+}
